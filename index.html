@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jiakai Huang’s academic homepage. Research focus: Embodied AI and World-Action Models (WAMs).">
+  <meta name="theme-color" content="#ffffff">
+  <title>Jiakai Huang — Academic Homepage</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #394149;
+      --muted: #555f68;
+      --link: #176a95;
+      --line: #e2e6e9;
+      --gutter: clamp(1rem, 4vw, 2rem);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: #fff; color: var(--ink); font: 1rem/1.65 'Trebuchet MS', Helvetica, sans-serif; }
+    a { color: var(--link); text-underline-offset: .17em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    .wrap { width: min(100%, 72rem); margin-inline: auto; padding-inline: var(--gutter); }
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead-inner, nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem 1.5rem; }
+    .masthead-inner { padding-block: 1rem; }
+    .masthead a { color: var(--muted); font-size: .95rem; text-decoration: none; }
+    .masthead a:hover { color: var(--link); text-decoration: underline; }
+    .masthead .brand { color: var(--ink); font-weight: 700; }
+    .layout { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; padding-block: 2.25rem 4rem; }
+    .profile { position: sticky; top: 1.5rem; font-size: .9rem; }
+    .portrait { display: block; width: 9.5rem; height: auto; aspect-ratio: 1; padding: .25rem; border: 1px solid var(--line); border-radius: 50%; object-fit: cover; object-position: center 40%; }
+    .profile h1 { margin: .7rem 0 .1rem; font-size: 1.25rem; line-height: 1.3; }
+    .affiliation { margin: 0; color: var(--muted); }
+    .profile-bio { margin: .4rem 0 0; color: var(--muted); }
+    .profile-links { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; margin: .9rem 0 0; padding: 0; list-style: none; }
+    main { min-width: 0; max-width: 51rem; }
+    main section + section { margin-top: 2rem; }
+    h2 { margin: 0 0 .7rem; padding-bottom: .35rem; border-bottom: 1px solid var(--line); font-size: 1.35rem; line-height: 1.35; }
+    p { margin: 0; }
+    #about p + p { margin-top: .7rem; }
+    main ul { margin: 0; padding-left: 1.3rem; }
+    main a { overflow-wrap: anywhere; }
+    .publication-list { margin: 0; padding: 0; list-style: none; }
+    .publication-list > li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; gap: clamp(1rem, 3vw, 2rem); padding-block: 1.35rem; }
+    .publication-list > li + li { border-top: 1px solid var(--line); }
+    .publication-figure { position: relative; margin: 0; }
+    .publication-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); box-shadow: 0 3px 9px #162b4733; }
+    .publication-badge { position: absolute; top: .55rem; left: -.35rem; padding: .15rem .65rem; background: #0c3e8f; color: #fff; font-size: .8rem; font-weight: 700; }
+    .publication-title { margin: 0; font-size: 1.04rem; line-height: 1.4; }
+    .publication-title a, .publication-links a { color: #204b88; }
+    .publication-authors, .publication-venue, .publication-note, .publication-links { margin-top: .4rem; font-size: .93rem; }
+    .publication-authors strong { color: var(--ink); }
+    .publication-venue { color: var(--muted); font-style: italic; }
+    .publication-note, .entry-dates { color: var(--muted); }
+    .publication-links { display: flex; flex-wrap: wrap; gap: .2rem .6rem; }
+    @media (max-width: 44rem) {
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding-block: 1.5rem 3rem; }
+      .profile { position: static; display: grid; grid-template-columns: 4.75rem minmax(0, 1fr); gap: .8rem; align-items: center; }
+      .portrait { width: 100%; }
+      .profile h1 { margin-top: 0; }
+      .profile-links { flex-flow: row wrap; gap: .15rem .9rem; margin-top: .35rem; }
+    }
+    @media (max-width: 36rem) {
+      .publication-list > li { grid-template-columns: minmax(0, 1fr); }
+      .publication-figure { width: min(100%, 28rem); }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top">Jiakai Huang</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About Me</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#honors">Honors and Awards</a>
+        <a href="#education">Education</a>
+        <a href="#internships">Internships</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside class="profile" aria-label="Profile">
+      <img class="portrait" src="avatar.jpg" alt="Jiakai Huang" width="314" height="400">
+      <div>
+        <h1>Jiakai Huang</h1>
+        <p class="affiliation">South China Normal University</p>
+        <p class="profile-bio">Outstanding Undergraduate · Robotics and Embodied AI</p>
+        <ul class="profile-links">
+          <li><a href="mailto:jiakaihuang.ea@gmail.com">Email</a></li>
+          <li><a href="https://github.com/JackHuang0701">GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?hl=en&amp;user=6rt89NwAAAAJ">Google Scholar</a></li>
+        </ul>
+      </div>
+    </aside>
+    <main>
+      <section id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <p>I’m Jiakai Huang, a graduate of the <a href="http://ai.scnu.edu.cn/">School of Artificial Intelligence</a> at <a href="https://www.scnu.edu.cn/">South China Normal University</a>. My research focuses on Embodied AI, particularly World-Action Models (WAMs). During my <a href="#internships">internship at ACE Robotics</a>, I contributed to the Kairos-3.0 project. I have also co-authored several papers on WAMs.</p>
+        <p>I am currently seeking <strong>research assistant (RA) positions and MPhil or PhD opportunities</strong>.</p>
+      </section>
+      <section id="research" aria-labelledby="research-title">
+        <h2 id="research-title">Research Interests</h2>
+        <ul>
+          <li>Embodied AI</li>
+          <li>World-Action Models (WAMs)</li>
+        </ul>
+      </section>
+      <section id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Publications</h2>
+        <ul class="publication-list" role="list">
+          <li>
+            <figure class="publication-figure">
+              <img src="publication-images/forewam.jpg" alt="Comparison of cascaded, joint, direct-policy, and ForeWAM approaches" width="960" height="378" loading="lazy">
+              <span class="publication-badge" aria-hidden="true">arXiv 2026</span>
+            </figure>
+            <div>
+              <h3 class="publication-title"><a href="https://arxiv.org/abs/2608.11605">Foresight Without Seeing: Latent Futures for World Action Models</a></h3>
+              <p class="publication-authors"><strong>Jiakai Huang</strong>, Zhongbo Wu, Siyu Xu, Zheng Zhang, Zihan Wang, Shan You, Chang Xu, Tao Huang</p>
+              <p class="publication-links"><a href="https://forewam.github.io/">[Project]</a> <a href="https://github.com/JackHuang0701/forewam-code">[Code]</a></p>
+              <p class="publication-venue">arXiv preprint, 2026</p>
+            </div>
+          </li>
+          <li>
+            <figure class="publication-figure">
+              <img src="publication-images/pasa-kv.jpg" alt="PASA-KV Figure 2a: the model’s action-facing visual interface" width="960" height="324" loading="lazy">
+              <span class="publication-badge" aria-hidden="true">arXiv 2026</span>
+            </figure>
+            <div>
+              <h3 class="publication-title"><a href="https://arxiv.org/abs/2610.39816">PASA-KV: Attacking Action-Facing Visual Routes in World Action Models</a></h3>
+              <p class="publication-authors">Zhongbo Wu, <strong>Jiakai Huang</strong>, Zheng Zhang, Siyu Xu, Kaixiang Chen, Xiaohong Liu, Shan You, Chang Xu, Tao Huang</p>
+              <p class="publication-links"><a href="https://awesome-airsome.github.io/PASA-KV-ProjectPage/">[Project]</a> <a href="https://github.com/awesome-airsome/PASA-KV">[Code]</a></p>
+              <p class="publication-venue">arXiv preprint, 2026</p>
+            </div>
+          </li>
+          <li>
+            <figure class="publication-figure">
+              <img src="publication-images/worldfailbench.jpg" alt="WorldFailBench overview comparing reference and world-model rollouts" width="960" height="606" loading="lazy">
+              <span class="publication-badge" aria-hidden="true">arXiv 2026</span>
+            </figure>
+            <div>
+              <h3 class="publication-title"><a href="https://arxiv.org/abs/2610.33565">WorldFailBench: Do World Models Understand Policy Failures?</a></h3>
+              <p class="publication-authors">Zheng Zhang, Xiaoyang Tang, Shuaiqi Cheng, <strong>Jiakai Huang</strong>, Zhongbo Wu, Ziyi Zhang, Yuan Si, Zeyu Liu, Weibo Gao, Shunyu Liu, Shan You, Fei Wang, Xiaogang Wang, Dacheng Tao</p>
+              <p class="publication-links"><a href="https://github.com/DAXIAORobotics/WorldFailBench">[Project]</a></p>
+              <p class="publication-venue">arXiv preprint, 2026</p>
+            </div>
+          </li>
+          <li>
+            <figure class="publication-figure">
+              <img src="publication-images/kairos.jpg" alt="Kairos framework overview: world understanding, generation, and prediction" width="960" height="463" loading="lazy">
+              <span class="publication-badge" aria-hidden="true">Technical Report</span>
+            </figure>
+            <div>
+              <h3 class="publication-title"><a href="https://arxiv.org/pdf/2606.16533">Kairos: A Regret-Aware Native World-Action Model Stack for Physical AI</a></h3>
+              <p class="publication-authors">Kairos Team: Fei Wang, Shan You, Qiming Zhang, Tao Huang, Zuoyi Fu, Zhisheng Zheng, Yunlong Xi, Feng Lv, Xiaoming Wu, Zeyu Liu, Cong Wan, Pu Li, Ruiqing Yang, Xiaoou Li, Wei Wang, Kangkang Zhu, Yuwei Zhang, Shi Fu, Zheng Zhang, Xiaoning Wu, Xuzeng Fan, Dacheng Tao, Xiaogang Wang</p>
+              <p class="publication-links"><a href="https://github.com/DAXIAORobotics/kairos">[Code]</a></p>
+              <p class="publication-venue">Kairos-3.0 Technical Report</p>
+              <p class="publication-note">Jiakai Huang contributed as an intern.</p>
+            </div>
+          </li>
+          <li>
+            <figure class="publication-figure">
+              <img src="publication-images/sacil.jpg" alt="SACIL pipeline for size-aware language-conditioned robotic manipulation" width="732" height="400" loading="lazy">
+              <span class="publication-badge" aria-hidden="true">BMVC 2025</span>
+            </figure>
+            <div>
+              <h3 class="publication-title"><a href="https://bmvc2025.bmva.org/proceedings/716/">Size-aware Contrastive Imitation Learning for Language-conditioned Multi-task Robotic Manipulation</a></h3>
+              <p class="publication-authors"><strong>Jiakai Huang</strong>, Weiping Zheng</p>
+              <p class="publication-links"><a href="https://sacil-robot.github.io/">[Project]</a></p>
+              <p class="publication-venue">British Machine Vision Conference (BMVC), 2025</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+      <section id="honors" aria-labelledby="honors-title">
+        <h2 id="honors-title">Honors and Awards</h2>
+        <ul>
+          <li>Outstanding Undergraduate Graduate, South China Normal University</li>
+        </ul>
+      </section>
+      <section id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <p><strong>South China Normal University</strong> <span class="entry-dates">(2022–2026)</span><br>Undergraduate studies, School of Artificial Intelligence</p>
+      </section>
+      <section id="internships" aria-labelledby="internships-title">
+        <h2 id="internships-title">Internships</h2>
+        <p><strong><a href="https://www.acerobotics.com/en/">ACE Robotics</a></strong> <span class="entry-dates">(<time datetime="2026-05">2026.05</time>–<time datetime="2026-08">2026.08</time>)</span></p>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p><a href="mailto:jiakaihuang.ea@gmail.com">jiakaihuang.ea@gmail.com</a></p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
